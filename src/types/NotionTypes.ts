@@ -1,10 +1,10 @@
-import type { Client } from '@notionhq/client';
 import type {
-  DatabaseObjectResponse,
+  Client,
+  DataSourceObjectResponse,
   PageObjectResponse,
-  PartialDatabaseObjectResponse,
+  PartialDataSourceObjectResponse,
   PartialPageObjectResponse,
-} from '@notionhq/client/build/src/api-endpoints';
+} from '@notionhq/client';
 
 export type Title = string;
 export type Relation = string;
@@ -31,8 +31,8 @@ export type SimplifiedNotionEntity = Record<string, NotionType>;
 export type NotionRawEntity =
   | PageObjectResponse
   | PartialPageObjectResponse
-  | PartialDatabaseObjectResponse
-  | DatabaseObjectResponse;
+  | PartialDataSourceObjectResponse
+  | DataSourceObjectResponse;
 
 export type NotionRawEntityOrNull = NotionRawEntity | null;
 

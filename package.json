@@ -34,6 +34,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.1",
     "@eslint/js": "^9.39.5",
+    "@notionhq/client": "^2.3.0",
     "@types/jest": "^29.5.14",
     "@types/node": "^22.15.17",
     "@typescript-eslint/eslint-plugin": "^8.72.2",
@@ -49,7 +50,7 @@
     "typescript": "^5.9.3",
     "typescript-strict-plugin": "^2.4.4"
   },
-  "dependencies": {
+  "peerDependencies": {
     "@notionhq/client": "^2.3.0"
   },
   "publishConfig": {
